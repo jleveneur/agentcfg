@@ -1,7 +1,7 @@
 # agentcfg
 
 > [!IMPORTANT]
-> This repository is archived. agentcfg is developed in [`packages/agentcfg`](https://github.com/jleveneur/jleveneur/tree/main/packages/agentcfg) of the jleveneur monorepo, and still published to npm as `@jleveneur/agentcfg`.
+> This repository is archived and agentcfg is no longer maintained. `@jleveneur/agentcfg@0.4.2` on npm is the last release; it was published from the jleveneur monorepo, where agentcfg lived for a while, so its `repository` link on npm points there.
 
 One MCP config for Cursor, Claude Code, Codex, VS Code, and Gemini CLI, plus a scan that finds every MCP server on the machine.
 
